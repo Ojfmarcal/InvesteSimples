@@ -4,9 +4,9 @@
   "name": "Petrobras",
   "sector": "Petróleo e gás",
   "valuation_model": "multiples",
-  "price": 42.18,
-  "price_date": "07/12/2026",
-  "asof": "07/12/2026",
+  "price": 40.59,
+  "price_date": "08/12/2026",
+  "asof": "08/12/2026",
   "quality": "A cotação de R$ 42,65 vem da página do Investidor10 numa matéria de 19/11/2026 (horário não informado). Não coletei Ebitda, dívida, Brent nem produção atual. O plano 2027–2031 será apresentado em 23/11/2026.",
   "disclaimer": "Análise estruturada com dados públicos coletados por mim e premissas minhas. Não é recomendação de investimento.",
   "price_source": "Brapi"
@@ -307,9 +307,9 @@
     "label": "nov/26"
    },
    {
-    "date": "2026-12-07",
-    "value": 42.18,
-    "label": "07/12"
+    "date": "2026-12-08",
+    "value": 40.59,
+    "label": "08/12"
    }
   ],
   "low52": 29.53,

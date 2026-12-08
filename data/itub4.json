@@ -4,9 +4,9 @@
   "name": "Itaú Unibanco",
   "sector": "Bancos",
   "valuation_model": "pvp",
-  "price": 39.79,
-  "price_date": "07/12/2026",
-  "asof": "07/12/2026",
+  "price": 39.14,
+  "price_date": "08/12/2026",
+  "asof": "08/12/2026",
   "quality": "Os dados do 3T26 vêm do release oficial do Itaú (6-K na SEC, 03/11/2026). A cotação de R$ 39,94 é de 04/11; a Genial usa R$ 38,69 de 30/10. O VPA de R$ 19,06 é implícito (R$ 38,69 ÷ P/VP de 2,03x projetado pela Genial, cálculo meu): confirme no balanço. Premissas do modelo base são as da Genial.",
   "disclaimer": "Análise estruturada com dados públicos coletados por mim e premissas minhas. Não é recomendação de investimento.",
   "price_source": "Brapi"
@@ -463,9 +463,9 @@
     "label": "nov/26"
    },
    {
-    "date": "2026-12-07",
-    "value": 39.79,
-    "label": "07/12"
+    "date": "2026-12-08",
+    "value": 39.14,
+    "label": "08/12"
    }
   ],
   "low52": 37.35,

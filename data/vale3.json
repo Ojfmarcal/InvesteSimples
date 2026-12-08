@@ -4,9 +4,9 @@
   "name": "Vale",
   "sector": "Mineração",
   "valuation_model": "multiples",
-  "price": 58.31,
-  "price_date": "07/12/2026",
-  "asof": "07/12/2026",
+  "price": 58.6,
+  "price_date": "08/12/2026",
+  "asof": "08/12/2026",
   "quality": "Cotação não confirmada: a página do Investidor10 mostra R$ 58,46 num painel e \"acima de R$ 64\" no texto de 06/11. Por isso não há comparação com preço. Não coletei Ebitda, dívida nem preço do minério.",
   "disclaimer": "Análise estruturada com dados públicos coletados por mim e premissas minhas. Não é recomendação de investimento.",
   "price_source": "Brapi"
@@ -257,9 +257,9 @@
     "label": "nov/26"
    },
    {
-    "date": "2026-12-07",
-    "value": 58.31,
-    "label": "07/12"
+    "date": "2026-12-08",
+    "value": 58.6,
+    "label": "08/12"
    }
   ],
   "low52": 54.61,
