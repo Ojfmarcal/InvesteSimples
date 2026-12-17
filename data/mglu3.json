@@ -4,9 +4,9 @@
   "name": "Magazine Luiza",
   "sector": "Varejo eletro e digital",
   "valuation_model": "multiples",
-  "price": 8.55,
-  "price_date": "16/12/2026",
-  "asof": "16/12/2026",
+  "price": 8.8,
+  "price_date": "17/12/2026",
+  "asof": "17/12/2026",
   "quality": "Cotação e múltiplos vêm do Investidor10 sem data. O lucro de R$ 14 mi é o ajustado; as fontes divergem em prejuízo ou lucro contábil e eu não confirmei. Não há DCF nesta versão.",
   "disclaimer": "Análise estruturada com dados públicos coletados por mim e premissas minhas. Não é recomendação de investimento.",
   "price_source": "Brapi"
@@ -222,7 +222,7 @@
   "sub": "fechamento mensal de 12 meses e cotação atual · Brapi",
   "points": [
    {
-    "date": "2025-12-16",
+    "date": "2025-12-17",
     "value": 8.94,
     "label": "dez/25"
    },
@@ -282,9 +282,9 @@
     "label": "nov/26"
    },
    {
-    "date": "2026-12-16",
-    "value": 8.55,
-    "label": "16/12"
+    "date": "2026-12-17",
+    "value": 8.8,
+    "label": "17/12"
    }
   ],
   "low52": 3.76,
